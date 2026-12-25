@@ -15,9 +15,9 @@ class Resume(BaseModel):
         description="Years of experience; use 0 if not stated"
     )
 resume_text = """
-Maya Kumar
-Email: maya@example.com
-Phone: 9876543210
+kavin sharvesh
+Email: kavin@example.com
+Phone: 9361467882
 Skills: Python, SQL, Power BI
 Experience: 2 years as a junior data analyst.
 """
